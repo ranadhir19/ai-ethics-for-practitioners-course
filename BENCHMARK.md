@@ -38,7 +38,7 @@ scorable points.
 
 | Module block | Score | Essentials | Reviewer notes |
 |---|---|---|---|
-| Module 1 (AEP 1.01–1.04) + Phase I integration checkpoint | — pending pre-production — | — | |
+| Module 1 (AEP 1.01–1.04) + Phase I integration checkpoint | **79/90 (87.8%) — FAIL (Essentials)** | Accuracy 8/10, Practice & Assessment 8/10, Transfer 8/10 — full marks not met | Fresh-eyes re-score 2026-12-16 (two independent reviewers; full record in the goal workspace, BENCHMARK_PRESCORE_module1-block_2026-12-16). Percentage bar met; Essentials fail. Cures: author the Phase I integration checkpoint pack (§5.2 deliverable with rubric), apply Planning §6's mandatory testing table to Module 1 projects, run the four Part 3 labs end-to-end and file the evidence, fix the SHAP-baseline wording in AEP 1.04 Parts 1–3 and "direct proportion" in AEP 1.03 Part 2. No Module 1 lesson produces for publish until a re-score passes. |
 | Module 2 (AEP 2.01–2.04) + midterm integration project | — pending pre-production — | — | |
 | Module 3 (AEP 3.01–3.04) + red-team project | — pending pre-production — | — | |
 | Module 4 (AEP 4.01–4.04) + capstone module | — pending pre-production — | — | |
